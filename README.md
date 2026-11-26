@@ -40,6 +40,7 @@ Scripts using standard characters only (no homebrew).
 | [Escort Mission](custom/Escort_Mission.json) | capt'n jakub | Hermit-Lunatic-Recluse-Saint |
 | [I Know What I'm About, Son](custom/I_Know_What_Im_About_Son.json) | capt'n jakub | Hermit is either Lunatic or Drunk,<br>with the Tinker and Mutant abilities to boot,<br>and a solo Yaggababble:<br>most players can explode at any point |
 | [Miss-a-Line](custom/Miss-a-Line.json) | capt'n jakub | solo Typhon<br>[database](https://botcscripts.com/script/6595) |
+| [Must Be Something I Ate](custom/Must_Be_Something_I_Ate.json) | capt'n jakub | extremely ambiguous Cannibal buffet, with Tor to further limit their information at night |
 | [One and Done](custom/One_and_Done.json) | capt'n jakub | mostly once per game abilities |
 | [Pick-a-Goon](custom/Pick-A-Goon.json) | capt'n jakub | all evil and most good characters choose in the night<br>[database](https://www.botcscripts.com/script/11227) |
 | [Stuff Happens](custom/Stuff_Happens.json) | capt'n jakub | Wizard (and Alchemist), Amnesiac, bunch of droisoning<br>[database](https://botcscripts.com/script/6765) |
