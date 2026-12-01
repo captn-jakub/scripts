@@ -1,8 +1,8 @@
 [
   {
     "id": "_meta",
-    "author": "capt'n jakub",
-    "name": "All Live"
+    "name": "All Live",
+    "author": "capt'n jakub"
   },
   "king",
   "innkeeper",
@@ -10,7 +10,7 @@
   "ravenkeeper",
   "banshee",
   "fool",
-  "lunatic",
+  "klutz",
   "saint",
   "fearmonger",
   "goblin",
