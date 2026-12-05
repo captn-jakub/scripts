@@ -1,8 +1,8 @@
 [
   {
     "id": "_meta",
-    "author": "capt'n jakub",
-    "name": "Delegation of Duties v0.3"
+    "name": "Delegation of Duties",
+    "author": "capt'n jakub"
   },
   "pixie",
   "bountyhunter",
@@ -22,17 +22,17 @@
   "klutz",
   "moonchild",
   "godfather",
+  "harpy",
   "witch",
   "fearmonger",
   "psychopath",
+  "assassin",
   "yaggababble",
-  "pukka",
   "lilmonsta",
-  "ojo",
   "butcher",
   "gunslinger",
-  "gnome",
   "voudon",
-  "spiritofivory",
+  "gnome",
+  "fibbin",
   "sentinel"
 ]
