@@ -7,9 +7,9 @@
       "https://raw.githubusercontent.com/captn-jakub/scripts/deserter/homebrew/characters/assets/dezerter_evil.png"
     ],
     "team": "outsider",
-    "ability": "When there are 4 players alive, you die. If you are executed, a player might die tonight, even if you are drunk or poisoned.",
+    "ability": "When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.",
     "flavor": "I've had enough. I want to go home.",
-    "otherNightReminder": "If the Deserter was executed today, a player might die, even if the Deserter is drunk or poisoned. :reminder: If there are 4 players alive, the Deserter dies. :reminder:",
+    "otherNightReminder": "If the Deserter was executed today, a player might die, even if the Deserter is drunk or poisoned. :reminder: If there are 4 or fewer players alive, the Deserter dies. :reminder:",
     "otherNight": 80,
     "reminders": [
       "Dead",
