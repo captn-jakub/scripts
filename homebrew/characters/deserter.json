@@ -3,8 +3,8 @@
     "id": "deserter",
     "name": "Deserter",
     "image": [
-      "https://raw.githubusercontent.com/captn-jakub/scripts/dezerter/homebrew/characters/assets/dezerter.png",
-      "https://raw.githubusercontent.com/captn-jakub/scripts/dezerter/homebrew/characters/assets/dezerter_evil.png"
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/dezerter.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/dezerter_evil.png"
     ],
     "team": "outsider",
     "ability": "When there are 4 players alive, you die. If you are executed, a player might die tonight.",
