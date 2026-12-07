@@ -10,9 +10,11 @@
 
 ## Characters
 
-### [Deserter (Outsider)](homebrew/characters/deserter.json)
+### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
 
-**When there are 4 players alive, you die. If you are executed, a player might die tonight.**
+**When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
+
+Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
 
 ### <img src="homebrew/characters/assets/partisant.png" width=100 align=center /> [Partisant (Townsfolk)](homebrew/characters/partisant.json)
 

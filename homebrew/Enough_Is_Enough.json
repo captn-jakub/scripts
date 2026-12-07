@@ -1,0 +1,90 @@
+[
+  {
+    "id": "_meta",
+    "name": "Enough Is Enough",
+    "author": "capt'n jakub",
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "lleech",
+      "xaan",
+      "widow",
+      "godfather",
+      "devilsadvocate",
+      "pukka",
+      "librarian",
+      "grandmother",
+      "balloonist",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "xaan",
+      "innkeeper",
+      "gambler",
+      "devilsadvocate",
+      "lycanthrope",
+      "pukka",
+      "po",
+      "lleech",
+      "assassin",
+      "godfather",
+      "gossip",
+      "plaguedoctor",
+      "tinker",
+      "moonchild",
+      "grandmother",
+      "deserter",
+      "towncrier",
+      "balloonist",
+      "dawn"
+    ],
+    "bootlegger": [
+      "Homebrew character: Deserter (Outsider)"
+    ]
+  },
+  "grandmother",
+  "librarian",
+  "balloonist",
+  "towncrier",
+  "innkeeper",
+  "gambler",
+  "lycanthrope",
+  "gossip",
+  "fisherman",
+  "soldier",
+  "cannibal",
+  "tealady",
+  "mayor",
+  "tinker",
+  "plaguedoctor",
+  "moonchild",
+  {
+    "id": "deserter",
+    "name": "Deserter",
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter_evil.png"
+    ],
+    "team": "outsider",
+    "ability": "When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.",
+    "flavor": "I've had enough. I want to go home.",
+    "otherNightReminder": "If the Deserter was executed today, a player might die, even if the Deserter is drunk or poisoned. :reminder: If there are 4 or fewer players alive, the Deserter dies. :reminder:",
+    "otherNight": 80,
+    "reminders": [
+      "Dead",
+      "Dead",
+      "Executed Today"
+    ]
+  },
+  "godfather",
+  "devilsadvocate",
+  "assassin",
+  "widow",
+  "xaan",
+  "pukka",
+  "po",
+  "lleech",
+  "bootlegger"
+]
