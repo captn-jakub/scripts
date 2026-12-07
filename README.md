@@ -10,7 +10,7 @@
 
 ## Characters
 
-### [Deserter (Outsider)](homebrew/characters/deserter.json)
+### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
 
 **When there are 4 players alive, you die. If you are executed, a player might die tonight.**
 
