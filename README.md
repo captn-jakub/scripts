@@ -38,6 +38,7 @@ Scripts using standard characters only (no homebrew).
 | [Delegation of Duties](custom/Delegation_of_Duties.json) | capt'n jakub | [database](https://botcscripts.com/script/6763) |
 | [Don't Take My Word For It](custom/Dont_Take_My_Word_For_It.json) | capt'n jakub | hard mode: mechanical confirmation all around<br>[database](https://botcscripts.com/script/6764) |
 | [Escort Mission](custom/Escort_Mission.json) | capt'n jakub | Hermit-Lunatic-Recluse-Saint |
+| [I Know What I'm About, Son](custom/I_Know_What_Im_About_Son.json) | capt'n jakub | Hermit is either Lunatic or Drunk,<br>with the Tinker and Mutant abilities to boot,<br>and a solo Yaggababble:<br>most players can explode at any point |
 | [Miss-a-Line](custom/Miss-a-Line.json) | capt'n jakub | solo Typhon<br>[database](https://botcscripts.com/script/6595) |
 | [One and Done](custom/One_and_Done.json) | capt'n jakub | mostly once per game abilities |
 | [Pick-a-Goon](custom/Pick-A-Goon.json) | capt'n jakub | all evil and most good characters choose in the night<br>[database](https://www.botcscripts.com/script/11227) |
