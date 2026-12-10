@@ -6,6 +6,8 @@
     "version": 0.5,
     "firstNight": [
       "dusk",
+      "apprentice",
+      "bureaucrat",
       "poppygrower",
       "minioninfo",
       "demoninfo",
@@ -23,6 +25,7 @@
     ],
     "otherNight": [
       "dusk",
+      "bureaucrat",
       "poppygrower",
       "sailor",
       "gambler",
@@ -96,6 +99,11 @@
   "lilmonsta",
   "shabaloth",
   "po",
+  "bureaucrat",
+  "judge",
+  "apprentice",
+  "voudon",
+  "scapegoat",
   "sentinel",
   "bootlegger"
 ]
