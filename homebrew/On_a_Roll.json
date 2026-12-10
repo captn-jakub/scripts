@@ -1,8 +1,9 @@
 [
   {
     "id": "_meta",
+    "name": "On a Roll",
     "author": "capt'n jakub",
-    "name": "On a Roll v0.4",
+    "version": 0.5,
     "firstNight": [
       "dusk",
       "poppygrower",
@@ -10,11 +11,11 @@
       "demoninfo",
       "rampage",
       "sailor",
-      "preacher",
       "lilmonsta",
       "snakecharmer",
       "godfather",
       "devilsadvocate",
+      "harpy",
       "noble",
       "shugenja",
       "villageidiot",
@@ -24,13 +25,12 @@
       "dusk",
       "poppygrower",
       "sailor",
-      "preacher",
       "gambler",
       "snakecharmer",
       "devilsadvocate",
+      "harpy",
       "shabaloth",
       "po",
-      "vortox",
       "lilmonsta",
       "rampage",
       "assassin",
@@ -38,6 +38,7 @@
       "farmer",
       "moonchild",
       "towncrier",
+      "oracle",
       "villageidiot",
       "dawn"
     ]
@@ -45,10 +46,10 @@
   "noble",
   "shugenja",
   "sailor",
-  "preacher",
   "villageidiot",
   "snakecharmer",
   "towncrier",
+  "oracle",
   "gambler",
   "soldier",
   "farmer",
@@ -56,11 +57,12 @@
   "poppygrower",
   "pacifist",
   "drunk",
-  "klutz",
   "moonchild",
   "mutant",
+  "puzzlemaster",
   "godfather",
   "devilsadvocate",
+  "harpy",
   "assassin",
   {
     "id": "rampage",
@@ -94,7 +96,6 @@
   "lilmonsta",
   "shabaloth",
   "po",
-  "vortox",
-  "bootlegger",
-  "sentinel"
+  "sentinel",
+  "bootlegger"
 ]
