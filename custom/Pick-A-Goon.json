@@ -1,8 +1,8 @@
 [
   {
     "id": "_meta",
-    "author": "capt'n jakub",
-    "name": "Pick-A-Goon!"
+    "name": "Pick-A-Goon!",
+    "author": "capt'n jakub"
   },
   "bountyhunter",
   "empath",
@@ -29,5 +29,10 @@
   "nodashii",
   "ojo",
   "po",
+  "thief",
+  "bureaucrat",
+  "harlot",
+  "gunslinger",
+  "bonecollector",
   "sentinel"
 ]
