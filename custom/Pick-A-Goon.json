@@ -2,8 +2,10 @@
   {
     "id": "_meta",
     "name": "Pick-A-Goon!",
-    "author": "capt'n jakub"
+    "author": "capt'n jakub",
+    "version": 0.1
   },
+
   "bountyhunter",
   "empath",
   "chambermaid",
@@ -17,22 +19,27 @@
   "cannibal",
   "ravenkeeper",
   "fool",
+
   "hermit",
   "butler",
   "goon",
   "barber",
+
   "devilsadvocate",
   "harpy",
   "witch",
   "marionette",
+
   "pukka",
   "nodashii",
   "ojo",
   "po",
+
   "thief",
   "bureaucrat",
   "harlot",
   "gunslinger",
   "bonecollector",
+
   "sentinel"
 ]
