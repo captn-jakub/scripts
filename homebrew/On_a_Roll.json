@@ -6,6 +6,8 @@
     "version": 0.5,
     "firstNight": [
       "dusk",
+      "apprentice",
+      "bureaucrat",
       "poppygrower",
       "minioninfo",
       "demoninfo",
@@ -23,6 +25,7 @@
     ],
     "otherNight": [
       "dusk",
+      "bureaucrat",
       "poppygrower",
       "sailor",
       "gambler",
@@ -43,6 +46,7 @@
       "dawn"
     ]
   },
+
   "noble",
   "shugenja",
   "sailor",
@@ -56,10 +60,12 @@
   "fool",
   "poppygrower",
   "pacifist",
+
   "drunk",
   "moonchild",
   "mutant",
   "puzzlemaster",
+
   "godfather",
   "devilsadvocate",
   "harpy",
@@ -93,9 +99,17 @@
       }
     ]
   },
+
   "lilmonsta",
   "shabaloth",
   "po",
+
+  "bureaucrat",
+  "judge",
+  "apprentice",
+  "voudon",
+  "scapegoat",
+
   "sentinel",
   "bootlegger"
 ]
