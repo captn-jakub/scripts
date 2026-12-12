@@ -3,6 +3,7 @@
     "id": "_meta",
     "name": "Guerrilla Warfare",
     "author": "capt'n jakub",
+    "version": 0.5,
     "bootlegger": [
       "Homebrew character: Partisant (Townsfolk)"
     ],
@@ -48,6 +49,7 @@
       "dawn"
     ]
   },
+
   "chef",
   "librarian",
   "bountyhunter",
@@ -80,18 +82,22 @@
   "lycanthrope",
   "seamstress",
   "minstrel",
+
   "hermit",
   "tinker",
   "recluse",
   "mutant",
+
   "mezepheles",
   "godfather",
   "assassin",
   "widow",
+
   "pukka",
   "ojo",
   "vigormortis",
   "fanggu",
+
   "harlot",
   "bonecollector",
   "voudon",
