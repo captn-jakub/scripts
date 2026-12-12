@@ -1,9 +1,11 @@
 [
   {
     "id": "_meta",
+    "name": "Stuff Happens",
     "author": "capt'n jakub",
-    "name": "Stuff Happens v0.1"
+    "version": 0.1
   },
+
   "noble",
   "shugenja",
   "pixie",
@@ -17,15 +19,23 @@
   "amnesiac",
   "farmer",
   "magician",
+
   "drunk",
   "tinker",
   "mutant",
   "puzzlemaster",
+
   "mezepheles",
   "godfather",
   "poisoner",
   "wizard",
+
   "imp",
   "vigormortis",
-  "fanggu"
+  "fanggu",
+  "bonecollector",
+  "apprentice",
+  "bishop",
+  "deviant",
+  "gnome"
 ]
