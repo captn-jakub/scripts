@@ -1,8 +1,12 @@
 [
   {
     "id": "_meta",
-    "author": "capt'n jakub",
     "name": "Guerrilla Warfare",
+    "author": "capt'n jakub",
+    "version": 0.5,
+    "bootlegger": [
+      "Homebrew character: Partisant (Townsfolk)"
+    ],
     "firstNight": [
       "dusk",
       "minioninfo",
@@ -22,6 +26,8 @@
     ],
     "otherNight": [
       "dusk",
+      "harlot",
+      "bonecollector",
       "innkeeper",
       "gambler",
       "mezepheles",
@@ -41,11 +47,9 @@
       "bountyhunter",
       "general",
       "dawn"
-    ],
-    "bootlegger": [
-      "Homebrew character: Partisant (Townsfolk)"
     ]
   },
+
   "chef",
   "librarian",
   "bountyhunter",
@@ -78,17 +82,25 @@
   "lycanthrope",
   "seamstress",
   "minstrel",
+
   "hermit",
   "tinker",
   "recluse",
   "mutant",
+
   "mezepheles",
   "godfather",
   "assassin",
   "widow",
+
   "pukka",
   "ojo",
   "vigormortis",
   "fanggu",
+
+  "harlot",
+  "bonecollector",
+  "voudon",
+  "beggar",
   "bootlegger"
 ]

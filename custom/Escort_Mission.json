@@ -2,8 +2,10 @@
   {
     "id": "_meta",
     "name": "Escort Mission",
-    "author": "capt'n jakub"
+    "author": "capt'n jakub",
+    "version": 0.3
   },
+
   "noble",
   "pixie",
   "highpriestess",
@@ -17,16 +19,24 @@
   "juggler",
   "farmer",
   "mayor",
+
   "hermit",
   "lunatic",
   "recluse",
   "saint",
+
   "poisoner",
   "widow",
   "xaan",
   "marionette",
   "wraith",
+
   "pukka",
   "imp",
-  "fanggu"
+  "fanggu",
+
+  "barista",
+  "harlot",
+  "matron",
+  "judge"
 ]
