@@ -1,8 +1,9 @@
 [
   {
     "id": "_meta",
-    "name": "Miss-a-Line v0.4",
-    "author": "capt'n jakub"
+    "name": "Miss-a-Line",
+    "author": "capt'n jakub",
+    "version": "0.4.0"
   },
   "knight",
   "librarian",
@@ -20,15 +21,18 @@
   "soldier",
   "cannibal",
   "sage",
+
   "drunk",
   "recluse",
   "politician",
   "puzzlemaster",
+
   "mezepheles",
   "witch",
   "cerenovus",
   "assassin",
   "marionette",
   "scarletwoman",
+
   "lordoftyphon"
 ]
