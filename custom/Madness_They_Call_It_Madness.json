@@ -2,7 +2,8 @@
   {
     "id": "_meta",
     "name": "Madness, They Call It Madness",
-    "author": "capt'n jakub"
+    "author": "capt'n jakub",
+    "version": "0.1"
   },
   "noble",
   "investigator",
@@ -28,5 +29,10 @@
   "goblin",
   "imp",
   "kazali",
-  "legion"
+  "legion",
+  "harlot",
+  "apprentice",
+  "bishop",
+  "deviant",
+  "gnome"
 ]
