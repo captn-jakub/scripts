@@ -3,12 +3,10 @@
     "id": "_meta",
     "name": "Miss-a-Line",
     "author": "capt'n jakub",
-    "version": "0.1.0"
+    "version": "0.4.0"
   },
   "knight",
-  "librarian",
   "pixie",
-  "balloonist",
   "chambermaid",
   "flowergirl",
   "oracle",
