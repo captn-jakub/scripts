@@ -6,12 +6,12 @@
     "version": "0.4.0"
   },
   "knight",
-  "pixie",
   "chambermaid",
   "flowergirl",
   "oracle",
   "innkeeper",
   "gambler",
+  "acrobat",
   "gossip",
   "savant",
   "philosopher",
@@ -26,6 +26,7 @@
   "puzzlemaster",
 
   "mezepheles",
+  "poisoner",
   "witch",
   "cerenovus",
   "assassin",
