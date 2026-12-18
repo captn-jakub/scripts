@@ -28,6 +28,12 @@ Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
 
 Test Script: [On a Roll](homebrew/On_a_Roll.json)
 
+### <img src="homebrew/characters/assets/vindicta.png" width=100 align=center /> [Vindicta (Demon)](homebrew/characters/vindicta.json)
+
+**Each night\*, choose a player: they die. If an evil player was executed today, choose another: they die.**
+
+Test Script: TBD
+
 
 # Custom Scripts
 
