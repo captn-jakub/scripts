@@ -10,17 +10,17 @@
 
 ## Characters
 
-### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
-
-**When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
-
-Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
-
 ### <img src="homebrew/characters/assets/partisant.png" width=100 align=center /> [Partisant (Townsfolk)](homebrew/characters/partisant.json)
 
 **You start knowing 1 in-play Townsfolk. If they die at night, an evil player dies (once). The Demon knows a Partisant is in play.**
 
 Test Script: [Guerrilla Warfare](homebrew/Guerrilla_Warfare.json)
+
+### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
+
+**When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
+
+Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
 
 ### <img src="homebrew/characters/assets/rampage.png" width=100 align=center /> [Rampage (Minion)](homebrew/characters/rampage.json)
 
