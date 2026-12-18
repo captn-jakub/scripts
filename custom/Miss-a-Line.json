@@ -1,32 +1,43 @@
 [
   {
     "id": "_meta",
+    "name": "Miss-a-Line",
     "author": "capt'n jakub",
-    "name": "Miss-a-Line v0.3"
+    "version": "1.0.0"
   },
   "knight",
-  "mathematician",
+  "chambermaid",
   "flowergirl",
   "oracle",
   "innkeeper",
-  "monk",
+  "gambler",
   "acrobat",
   "gossip",
   "savant",
   "philosopher",
+  "fisherman",
   "soldier",
   "cannibal",
   "sage",
+
+  "drunk",
   "recluse",
-  "sweetheart",
   "politician",
   "puzzlemaster",
+
   "mezepheles",
-  "godfather",
   "poisoner",
   "witch",
+  "cerenovus",
   "assassin",
   "marionette",
   "scarletwoman",
-  "lordoftyphon"
+
+  "lordoftyphon",
+
+  "bureaucrat",
+  "matron",
+  "gangster",
+  "bonecollector",
+  "voudon"
 ]
