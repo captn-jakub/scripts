@@ -10,23 +10,29 @@
 
 ## Characters
 
-### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
-
-**When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
-
-Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
-
 ### <img src="homebrew/characters/assets/partisant.png" width=100 align=center /> [Partisant (Townsfolk)](homebrew/characters/partisant.json)
 
 **You start knowing 1 in-play Townsfolk. If they die at night, an evil player dies (once). The Demon knows a Partisant is in play.**
 
 Test Script: [Guerrilla Warfare](homebrew/Guerrilla_Warfare.json)
 
+### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
+
+**When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
+
+Test Script: [Enough Is Enough](homebrew/Enough_Is_Enough.json)
+
 ### <img src="homebrew/characters/assets/rampage.png" width=100 align=center /> [Rampage (Minion)](homebrew/characters/rampage.json)
 
 **On your 1st night, choose 3 players: the 1st time you nominate & execute 1 of them, they all might die tonight.**
 
 Test Script: [On a Roll](homebrew/On_a_Roll.json)
+
+### <img src="homebrew/characters/assets/vindicta.png" width=100 align=center /> [Vindicta (Demon)](homebrew/characters/vindicta.json)
+
+**Each night\*, choose a player: they die. If an evil player was executed today, choose another: they die.**
+
+Test Script: TBD
 
 
 # Custom Scripts
