@@ -1,0 +1,91 @@
+[
+  {
+    "id": "_meta",
+    "name": "",
+    "bootlegger": [
+      "Homebrew character: Vindicta (Demon)"
+    ],
+    "firstNight": [
+      "dusk",
+      "minioninfo",
+      "demoninfo",
+      "preacher",
+      "godfather",
+      "cerenovus",
+      "mezepheles",
+      "pixie",
+      "seamstress",
+      "villageidiot",
+      "cultleader",
+      "highpriestess",
+      "general",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "preacher",
+      "innkeeper",
+      "cerenovus",
+      "mezepheles",
+      "princess",
+      "vigormortis",
+      "vindicta",
+      "assassin",
+      "godfather",
+      "gossip",
+      "barber",
+      "plaguedoctor",
+      "tinker",
+      "ravenkeeper",
+      "oracle",
+      "seamstress",
+      "villageidiot",
+      "cultleader",
+      "highpriestess",
+      "general",
+      "dawn"
+    ]
+  },
+  "pixie",
+  "highpriestess",
+  "general",
+  "preacher",
+  "villageidiot",
+  "cultleader",
+  "oracle",
+  "innkeeper",
+  "gossip",
+  "alsaahir",
+  "seamstress",
+  "princess",
+  "ravenkeeper",
+  "tinker",
+  "recluse",
+  "plaguedoctor",
+  "barber",
+  "mezepheles",
+  "godfather",
+  "cerenovus",
+  "assassin",
+  {
+    "id": "vindicta",
+    "name": "Vindicta",
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/vindicta.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/vindicta_good.png"
+    ],
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. If an evil player was executed today, choose another: they die.",
+    "flavor": "TBD",
+    "otherNight": 50,
+    "otherNightReminder": "The Vindicta chooses a player. :reminder: If an evil player was executed todey, they choose another. :reminder:",
+    "reminders": [
+      "Dead",
+      "Dead",
+      "Executed Today"
+    ]
+  },
+  "vigormortis",
+  "sentinel",
+  "bootlegger"
+]
