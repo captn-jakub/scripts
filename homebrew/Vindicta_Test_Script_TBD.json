@@ -7,6 +7,7 @@
     ],
     "firstNight": [
       "dusk",
+      "magician",
       "minioninfo",
       "demoninfo",
       "preacher",
@@ -15,6 +16,7 @@
       "mezepheles",
       "pixie",
       "seamstress",
+      "noble",
       "villageidiot",
       "cultleader",
       "highpriestess",
@@ -27,7 +29,6 @@
       "innkeeper",
       "cerenovus",
       "mezepheles",
-      "princess",
       "vigormortis",
       "vindicta",
       "assassin",
@@ -46,6 +47,7 @@
       "dawn"
     ]
   },
+  "noble",
   "pixie",
   "highpriestess",
   "general",
@@ -57,8 +59,8 @@
   "gossip",
   "alsaahir",
   "seamstress",
-  "princess",
   "ravenkeeper",
+  "magician",
   "tinker",
   "recluse",
   "plaguedoctor",
