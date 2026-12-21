@@ -2,18 +2,23 @@
   {
     "id": "_meta",
     "name": "All Live",
-    "author": "capt'n jakub"
+    "author": "capt'n jakub",
+    "bootlegger": [
+      "There are no executions on day 1."
+    ],
+    "version": "2.0.0"
   },
   "innkeeper",
   "monk",
+  "farmer",
   "ravenkeeper",
   "banshee",
   "fool",
-  "pacifist",
   "klutz",
   "saint",
-  "fearmonger",
   "goblin",
+  "boomdandy",
   "alhadikhia",
-  "sentinel"
+  "sentinel",
+  "bootlegger"
 ]
