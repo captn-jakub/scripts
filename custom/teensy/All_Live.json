@@ -2,18 +2,25 @@
   {
     "id": "_meta",
     "name": "All Live",
-    "author": "capt'n jakub"
+    "author": "capt'n jakub",
+    "bootlegger": [
+      "There are no nominations on day 1.",
+      "The Banshee death is announced after all Al-Hadikhia choices are resolved.",
+      "Deaths triggered by 'if all live, all die' clause are simultaneous. If a player is protected by another dying player's ability, they don't die."
+    ],
+    "version": "2.0.0"
   },
   "innkeeper",
   "monk",
+  "farmer",
   "ravenkeeper",
   "banshee",
   "fool",
-  "pacifist",
   "klutz",
   "saint",
-  "fearmonger",
-  "goblin",
+  "cerenovus",
+  "marionette",
   "alhadikhia",
-  "sentinel"
+  "sentinel",
+  "bootlegger"
 ]
