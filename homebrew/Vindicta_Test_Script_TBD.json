@@ -2,9 +2,11 @@
   {
     "id": "_meta",
     "name": "",
+    "author": "capt'n jakub",
     "bootlegger": [
       "Homebrew character: Vindicta (Demon)"
     ],
+    "version": "0.1.0",
     "firstNight": [
       "dusk",
       "magician",
@@ -35,7 +37,6 @@
       "godfather",
       "gossip",
       "barber",
-      "plaguedoctor",
       "tinker",
       "ravenkeeper",
       "oracle",
@@ -61,9 +62,9 @@
   "seamstress",
   "ravenkeeper",
   "magician",
+  "hermit",
   "tinker",
   "recluse",
-  "plaguedoctor",
   "barber",
   "mezepheles",
   "godfather",
@@ -88,6 +89,5 @@
     "flavor": "TBD"
   },
   "vigormortis",
-  "sentinel",
   "bootlegger"
 ]
