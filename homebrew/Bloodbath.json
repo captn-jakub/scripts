@@ -2,12 +2,14 @@
   {
     "id": "_meta",
     "name": "Bloodbath",
+    "author": "capt'n jakub",
     "bootlegger": [
       "Partisant (Townsfolk)",
       "Deserter (Outsider)",
       "Rampage (Minion)",
       "Vindicta (Demon)"
     ],
+    "version": "0.1.0",
     "firstNight": [
       "dusk",
       "yaggababble",
