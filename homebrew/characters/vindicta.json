@@ -2,19 +2,19 @@
   {
     "id": "vindicta",
     "name": "Vindicta",
-    "image": [
-      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindicta.png",
-      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindictagood.png"
-    ],
     "team": "demon",
     "ability": "Each night*, choose a player: they die. If an evil player was executed today, choose another: they die.",
-    "flavor": "TBD",
-    "otherNight": 50,
     "otherNightReminder": "The Vindicta chooses a player. :reminder: If an evil player was executed todey, they choose another. :reminder:",
     "reminders": [
       "Dead",
       "Dead",
       "Executed Today"
-    ]
+    ],
+    "otherNight": 50,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindicta.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindictagood.png"
+    ],
+    "flavor": "TBD"
   }
 ]
