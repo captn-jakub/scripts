@@ -35,6 +35,13 @@ Test Script: [On a Roll](homebrew/On_a_Roll.json)
 Test Script: TBD
 
 
+## [Bloodbath](homebrew/Bloodbath.json)
+
+Script containing all above homebrew characters.
+
+Did not give it too much thought, so it's probably bad, but hopefully fun.
+
+
 # Custom Scripts
 
 Scripts using standard characters only (no homebrew).

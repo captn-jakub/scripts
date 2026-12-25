@@ -1,0 +1,162 @@
+[
+  {
+    "id": "_meta",
+    "name": "Bloodbath",
+    "bootlegger": [
+      "Partisant (Townsfolk)",
+      "Deserter (Outsider)",
+      "Rampage (Minion)",
+      "Vindicta (Demon)"
+    ],
+    "firstNight": [
+      "dusk",
+      "yaggababble",
+      "minioninfo",
+      "demoninfo",
+      "rampage",
+      "xaan",
+      "mezepheles",
+      "pixie",
+      "partisant",
+      "investigator",
+      "fortuneteller",
+      "grandmother",
+      "shugenja",
+      "villageidiot",
+      "bountyhunter",
+      "general",
+      "dawn"
+    ],
+    "otherNight": [
+      "dusk",
+      "xaan",
+      "innkeeper",
+      "mezepheles",
+      "fanggu",
+      "vindicta",
+      "yaggababble",
+      "rampage",
+      "assassin",
+      "gossip",
+      "partisant",
+      "moonchild",
+      "grandmother",
+      "deserter",
+      "ravenkeeper",
+      "fortuneteller",
+      "oracle",
+      "villageidiot",
+      "bountyhunter",
+      "general",
+      "dawn"
+    ]
+  },
+  "investigator",
+  "grandmother",
+  "shugenja",
+  "pixie",
+  "bountyhunter",
+  {
+    "id": "partisant",
+    "name": "Partisant",
+    "team": "townsfolk",
+    "ability": "You start knowing 1 in-play Townsfolk. If they die at night, an evil player dies (once). The Demon knows a Partisant is in play.",
+    "firstNightReminder": "Show the Townsfolk character token marked *KNOW*.\nWake the Demon. Show the Partisant token.",
+    "otherNightReminder": "If the player marked *KNOW* died tonight, an evil player dies. :reminder: :reminder:",
+    "reminders": [
+      "Know",
+      "Dead",
+      "No Ability"
+    ],
+    "firstNight": 50,
+    "otherNight": 60,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant_evil.png"
+    ],
+    "flavor": "You can kill the revolutionary, but never the revolution!"
+  },
+  "general",
+  "villageidiot",
+  "fortuneteller",
+  "oracle",
+  "innkeeper",
+  "gossip",
+  "alsaahir",
+  "ravenkeeper",
+  "goon",
+  "moonchild",
+  {
+    "id": "deserter",
+    "name": "Deserter",
+    "team": "outsider",
+    "ability": "When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.",
+    "otherNightReminder": "If the Deserter was executed today, a player might die, even if the Deserter is drunk or poisoned. :reminder: If there are 4 or fewer players alive, the Deserter dies. :reminder:",
+    "reminders": [
+      "Dead",
+      "Dead",
+      "Executed Today"
+    ],
+    "otherNight": 80,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter_evil.png"
+    ],
+    "flavor": "I've had enough. I want to go home."
+  },
+  "heretic",
+  "mezepheles",
+  "assassin",
+  {
+    "id": "rampage",
+    "name": "Rampage",
+    "team": "minion",
+    "ability": "On your 1st night, choose 3 players: the 1st time you nominate & execute 1 of them, they all might die tonight.",
+    "firstNightReminder": "The Rampage chooses 3 players. :reminder: :reminder: :reminder:",
+    "otherNightReminder": "If the Rampage nominated and executed 1 of the *TARGET* players today, all of them might die. :reminder: :reminder: :reminder: :reminder:",
+    "reminders": [
+      "Target",
+      "Target",
+      "Target",
+      "Dead",
+      "Dead",
+      "Dead",
+      "No Ability"
+    ],
+    "firstNight": 23,
+    "otherNight": 55,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage_good.png"
+    ],
+    "jinxes": [
+      {
+        "id": "plaguedoctor",
+        "reason": "If the Storyteller would gain the Rampage ability, a Minion gains it, and learns this."
+      }
+    ]
+  },
+  "xaan",
+  "yaggababble",
+  {
+    "id": "vindicta",
+    "name": "Vindicta",
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindicta.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindictagood.png"
+    ],
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. If an evil player was executed today, choose another: they die.",
+    "flavor": "TBD",
+    "otherNight": 50,
+    "otherNightReminder": "The Vindicta chooses a player. :reminder: If an evil player was executed todey, they choose another. :reminder:",
+    "reminders": [
+      "Dead",
+      "Dead",
+      "Executed Today"
+    ]
+  },
+  "fanggu",
+  "sentinel",
+  "bootlegger"
+]
