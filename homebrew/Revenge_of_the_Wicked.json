@@ -6,12 +6,12 @@
     "bootlegger": [
       "Homebrew character: Vindicta (Demon)"
     ],
+    "version": "0.1.0",
     "firstNight": [
       "dusk",
       "magician",
       "minioninfo",
       "demoninfo",
-      "preacher",
       "godfather",
       "cerenovus",
       "mezepheles",
@@ -25,7 +25,6 @@
     ],
     "otherNight": [
       "dusk",
-      "preacher",
       "innkeeper",
       "cerenovus",
       "mezepheles",
@@ -36,6 +35,7 @@
       "gossip",
       "banshee",
       "tinker",
+      "towncrier",
       "oracle",
       "seamstress",
       "villageidiot",
@@ -48,8 +48,8 @@
   "pixie",
   "highpriestess",
   "general",
-  "preacher",
   "villageidiot",
+  "towncrier",
   "oracle",
   "innkeeper",
   "gossip",
