@@ -1,0 +1,20 @@
+[
+  {
+    "id": "vindicta",
+    "name": "Vindicta",
+    "team": "demon",
+    "ability": "Each night*, choose a player: they die. If an evil player was executed today, choose another: they die.",
+    "otherNightReminder": "The Vindicta chooses a player. :reminder: If an evil player was executed todey, they choose another. :reminder:",
+    "reminders": [
+      "Dead",
+      "Dead",
+      "Executed Today"
+    ],
+    "otherNight": 50,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindicta.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindictagood.png"
+    ],
+    "flavor": "...and for your wicked deeds, and for your wicked ways, you shall be punished, not on this day, but on your last."
+  }
+]

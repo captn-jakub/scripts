@@ -49,29 +49,28 @@
       "dawn"
     ]
   },
-
   "chef",
   "librarian",
   "bountyhunter",
   {
     "id": "partisant",
     "name": "Partisant",
-    "image": [
-      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant.png",
-      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant_evil.png"
-    ],
     "team": "townsfolk",
     "ability": "You start knowing 1 in-play Townsfolk. If they die at night, an evil player dies (once). The Demon knows a Partisant is in play.",
-    "flavor": "You can kill the revolutionary, but never the revolution!",
-    "firstNight": 50,
-    "otherNight": 60,
     "firstNightReminder": "Show the Townsfolk character token marked *KNOW*.\nWake the Demon. Show the Partisant token.",
     "otherNightReminder": "If the player marked *KNOW* died tonight, an evil player dies. :reminder: :reminder:",
     "reminders": [
       "Know",
       "Dead",
       "No Ability"
-    ]
+    ],
+    "firstNight": 50,
+    "otherNight": 60,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant_evil.png"
+    ],
+    "flavor": "You can kill the revolutionary, but never the revolution!"
   },
   "general",
   "fortuneteller",
@@ -82,22 +81,18 @@
   "lycanthrope",
   "seamstress",
   "minstrel",
-
   "hermit",
   "tinker",
   "recluse",
   "mutant",
-
   "mezepheles",
   "godfather",
   "assassin",
   "widow",
-
   "pukka",
   "ojo",
   "vigormortis",
   "fanggu",
-
   "harlot",
   "bonecollector",
   "voudon",
