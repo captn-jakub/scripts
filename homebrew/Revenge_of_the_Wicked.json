@@ -6,7 +6,6 @@
     "bootlegger": [
       "Homebrew character: Vindicta (Demon)"
     ],
-    "version": "0.1.0",
     "firstNight": [
       "dusk",
       "magician",
@@ -20,7 +19,6 @@
       "seamstress",
       "noble",
       "villageidiot",
-      "cultleader",
       "highpriestess",
       "general",
       "dawn"
@@ -36,13 +34,11 @@
       "assassin",
       "godfather",
       "gossip",
-      "barber",
+      "banshee",
       "tinker",
-      "ravenkeeper",
       "oracle",
       "seamstress",
       "villageidiot",
-      "cultleader",
       "highpriestess",
       "general",
       "dawn"
@@ -54,18 +50,18 @@
   "general",
   "preacher",
   "villageidiot",
-  "cultleader",
   "oracle",
   "innkeeper",
   "gossip",
   "alsaahir",
   "seamstress",
-  "ravenkeeper",
+  "fisherman",
+  "banshee",
   "magician",
   "hermit",
+  "drunk",
   "tinker",
   "recluse",
-  "barber",
   "mezepheles",
   "godfather",
   "cerenovus",
@@ -86,7 +82,7 @@
       "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindicta.png",
       "https://raw.githubusercontent.com/captn-jakub/scripts/demon/homebrew/characters/assets/vindictagood.png"
     ],
-    "flavor": "...and for your wicked deeds, and for your wicked ways, you shall be punished, not on this day, but on your last."
+    "flavor": "And I will strike down upon thee with great vengeance and furious anger those who attempt to poison and destroy my brothers. And you will know I am the Lord when I lay my vengeance upon you."
   },
   "vigormortis",
   "bootlegger"
