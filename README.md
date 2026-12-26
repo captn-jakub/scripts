@@ -32,7 +32,7 @@ Test Script: [On a Roll](homebrew/On_a_Roll.json)
 
 **Each night\*, choose a player: they die. If an evil player was executed today, choose another: they die.**
 
-Test Script: TBD
+Test Script: [Revenge of the Wicked](homebrew/Revenge_of_the_Wicket.json)
 
 
 ## [Bloodbath](homebrew/Bloodbath.json)
