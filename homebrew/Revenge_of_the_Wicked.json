@@ -20,7 +20,6 @@
       "noble",
       "villageidiot",
       "highpriestess",
-      "general",
       "dawn"
     ],
     "otherNight": [
@@ -28,6 +27,7 @@
       "innkeeper",
       "cerenovus",
       "mezepheles",
+      "lycanthrope",
       "vigormortis",
       "vindicta",
       "assassin",
@@ -40,18 +40,17 @@
       "seamstress",
       "villageidiot",
       "highpriestess",
-      "general",
       "dawn"
     ]
   },
   "noble",
   "pixie",
   "highpriestess",
-  "general",
   "villageidiot",
   "towncrier",
   "oracle",
   "innkeeper",
+  "lycanthrope",
   "gossip",
   "alsaahir",
   "seamstress",
