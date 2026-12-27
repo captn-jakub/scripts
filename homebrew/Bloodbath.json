@@ -12,6 +12,7 @@
     "version": "0.1.0",
     "firstNight": [
       "dusk",
+      "apprentice",
       "yaggababble",
       "minioninfo",
       "demoninfo",
@@ -31,6 +32,8 @@
     ],
     "otherNight": [
       "dusk",
+      "harlot",
+      "bonecollector",
       "xaan",
       "innkeeper",
       "gambler",
@@ -157,6 +160,11 @@
     ],
     "flavor": "...and for your wicked deeds, and for your wicked ways, you shall be punished, not on this day, but on your last."
   },
+  "harlot",
+  "gunslinger",
+  "bonecollector",
+  "apprentice",
+  "gnome",
   "sentinel",
   "bootlegger"
 ]
