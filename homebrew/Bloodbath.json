@@ -9,7 +9,6 @@
       "Rampage (Minion)",
       "Vindicta (Demon)"
     ],
-    "version": "0.1.0",
     "firstNight": [
       "dusk",
       "apprentice",
@@ -18,6 +17,7 @@
       "demoninfo",
       "rampage",
       "xaan",
+      "harpy",
       "mezepheles",
       "partisant",
       "investigator",
@@ -36,6 +36,7 @@
       "xaan",
       "innkeeper",
       "gambler",
+      "harpy",
       "mezepheles",
       "vindicta",
       "yaggababble",
@@ -110,6 +111,7 @@
   },
   "heretic",
   "mezepheles",
+  "harpy",
   "assassin",
   {
     "id": "rampage",
