@@ -72,8 +72,8 @@
       "Dead",
       "No Ability"
     ],
-    "firstNight": 50,
-    "otherNight": 60,
+    "firstNight": 49,
+    "otherNight": 59,
     "image": [
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant.png",
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/partisant_evil.png"
@@ -102,7 +102,7 @@
       "Dead",
       "Executed Today"
     ],
-    "otherNight": 80,
+    "otherNight": 74,
     "image": [
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter.png",
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/deserter_evil.png"
@@ -129,8 +129,8 @@
       "Dead",
       "No Ability"
     ],
-    "firstNight": 23,
-    "otherNight": 55,
+    "firstNight": 24,
+    "otherNight": 57,
     "image": [
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage.png",
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage_good.png"
