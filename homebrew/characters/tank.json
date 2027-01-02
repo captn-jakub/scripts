@@ -1,0 +1,18 @@
+[
+  {
+    "id": "tank",
+    "name": "Tank",
+    "team": "townsfolk",
+    "ability": "If more than 1 player dies in the night, you learn this & may choose to die instead.",
+    "otherNightReminder": "If more than 1 player died tonight, wake the Tank: they might choose to die. :reminder: No other players can die tonight.",
+    "reminders": [
+      "Dead"
+    ],
+    "otherNight": 75,
+    "image": [
+      "https://raw.githubusercontent.com/captn-jakub/scripts/tftank/homebrew/characters/assets/tank.png",
+      "https://raw.githubusercontent.com/captn-jakub/scripts/tftank/homebrew/characters/assets/tankevil.png"
+    ],
+    "flavor": "Not on my watch!"
+  }
+]

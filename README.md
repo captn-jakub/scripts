@@ -16,6 +16,14 @@
 
 Test Script: [Guerrilla Warfare](homebrew/Guerrilla_Warfare.json)
 
+### <img src="homebrew/characters/assets/tank.png" width=100 align=center /> [Tank (Townsfolk)](homebrew/characters/tank.json)
+
+**If more than 1 player dies in the night, you learn this & may choose to die instead.**
+
+The Tank wakes as soon as a second player is marked with the death shroud in a single night. If the Tank chooses to die, the previous 2 players do not die, and no other players die tonight. The previously killed players do not die, so they do not come back to life (they do not gain a new use of their abilities).
+
+Test Script: TBD
+
 ### <img src="homebrew/characters/assets/deserter.png" width=100 align=center /> [Deserter (Outsider)](homebrew/characters/deserter.json)
 
 **When there are 4 players alive, you die. If you are executed, a player might die tonight, even if drunk or poisoned.**
