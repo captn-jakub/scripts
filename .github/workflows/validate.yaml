@@ -42,12 +42,6 @@ jobs:
               if [[ ! -z ${obj} ]]; then
                 # character found
                 echo "- ${script_file}"
-                # do not override night order values
-                firstN=$( echo "${obj}" | jq .firstNight )
-                otherN=$( echo "${obj}" | jq .otherNight )
-                # update the new version to match the script
-                [[ 'null' != ${firstN} ]] && full_character=$( echo "${full_character}" | jq -c '.firstNight = '"${firstN}" )
-                [[ 'null' != ${otherN} ]] && full_character=$( echo "${full_character}" | jq -c '.otherNight = '"${otherN}" )
                 # update the script
                 jq '(.[] | select(type=="object" and .id=="'"${char_id}"'")) |= '"${full_character}" "${script_file}" > tmp.json && mv tmp.json "${script_file}"
               fi

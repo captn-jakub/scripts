@@ -35,9 +35,9 @@
       "shabaloth",
       "po",
       "lilmonsta",
-      "rampage",
       "assassin",
       "godfather",
+      "rampage",
       "farmer",
       "moonchild",
       "towncrier",
@@ -83,8 +83,8 @@
       "Dead",
       "No Ability"
     ],
-    "firstNight": 23,
-    "otherNight": 55,
+    "firstNight": 24,
+    "otherNight": 57,
     "image": [
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage.png",
       "https://raw.githubusercontent.com/captn-jakub/scripts/main/homebrew/characters/assets/rampage_good.png"
